@@ -9,14 +9,14 @@ showWeatherInfo("dhaka");
         })
         function showWeatherInfo(cityInput){
             let lat,lon,element;
-        fetch("https://api.openweathermap.org/geo/1.0/direct?q="+cityInput+"&limit=5&appid=5ab045bbcf781f7a13344f5061a86f81")
+        fetch("https://api.openweathermap.org/geo/1.0/direct?q="+cityInput+"&limit=5&appid=")
         .then(res=>res.json())
         .then(data=>{
             
             let allData = data[0];
             lat=allData.lat;
             lon= allData.lon;
-            fetch("https://api.openweathermap.org/data/2.5/weather?lat="+lat+"&lon="+lon+"&appid=5ab045bbcf781f7a13344f5061a86f81")
+            fetch("https://api.openweathermap.org/data/2.5/weather?lat="+lat+"&lon="+lon+"&appid=")
             .then(res=>res.json())
             .then(data=>{
             const temp=data.main.temp;
